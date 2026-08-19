@@ -1,0 +1,11 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Local overrides / secrets (never commit real credentials)
+*.local.yml
+*.secret.local.yml
